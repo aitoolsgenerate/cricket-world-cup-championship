@@ -1,0 +1,6 @@
+{
+  "name": "Cricket World Cup Championship",
+  "description": "A mobile-first broadcast cricket championship game with Quick Match, World Cup Tournament, Practice Nets, batting and bowling controls, and full offline PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
